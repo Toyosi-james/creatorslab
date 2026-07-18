@@ -1,0 +1,76 @@
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --color-background: var(--theme-background);
+  --color-foreground: var(--theme-foreground);
+  --color-muted: var(--theme-muted);
+  --color-muted-foreground: var(--theme-muted-foreground);
+  --color-border: var(--theme-border);
+  --color-card: var(--theme-card);
+  --color-card-foreground: var(--theme-card-foreground);
+  --color-accent: var(--theme-accent);
+  --color-accent-hover: var(--theme-accent-hover);
+  --color-accent-foreground: var(--theme-accent-foreground);
+  --color-accent-muted: var(--theme-accent-muted);
+  --color-accent-subtle: var(--theme-accent-subtle);
+  --color-highlight: var(--theme-highlight);
+  --color-highlight-muted: var(--theme-highlight-muted);
+  --color-success: var(--theme-success);
+  --color-success-muted: var(--theme-success-muted);
+  --color-warning: var(--theme-warning);
+  --color-warning-muted: var(--theme-warning-muted);
+  --color-destructive: var(--theme-destructive);
+  --color-destructive-muted: var(--theme-destructive-muted);
+
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-xl: 0.875rem;
+  --radius-2xl: 1.125rem;
+
+  --shadow-card: var(--theme-shadow-card);
+  --shadow-elevated: var(--theme-shadow-elevated);
+  --shadow-glow: var(--theme-shadow-glow);
+  --gradient-brand: var(--theme-gradient-text);
+  --gradient-button: var(--theme-gradient-button);
+  --gradient-mesh: var(--theme-gradient-mesh);
+  --gradient-panel: var(--theme-gradient-panel);
+}
+
+html.dark,
+html.light {
+  --theme-background: #071a16;
+  --theme-foreground: #ecfdf5;
+  --theme-muted: #0c221c;
+  --theme-muted-foreground: #6b9080;
+  --theme-border: #1a3d34;
+  --theme-card: #102a24;
+  --theme-card-foreground: #ecfdf5;
+  --theme-accent: #10b981;
+  --theme-accent-hover: #34d399;
+  --theme-accent-foreground: #071a16;
+  --theme-accent-muted: #0d2e26;
+  --theme-accent-subtle: rgb(16 185 129 / 0.12);
+  --theme-highlight: #a3e635;
+  --theme-highlight-muted: rgb(163 230 53 / 0.12);
+  --theme-success: #34d399;
+  --theme-success-muted: rgb(52 211 153 / 0.12);
+  --theme-warning: #d4a017;
+  --theme-warning-muted: rgb(212 160 23 / 0.12);
+  --theme-destructive: #f87171;
+  --theme-destructive-muted: rgb(248 113 113 / 0.12);
+  --theme-shadow-card: 0 0 0 1px rgb(16 185 129 / 0.08), 0 12px 40px -16px rgb(0 0 0 / 0.45);
+  --theme-shadow-elevated: 0 0 0 1px rgb(16 185 129 / 0.12), 0 24px 56px -20px rgb(0 0 0 / 0.55);
+  --theme-shadow-glow: 0 0 36px -12px rgb(16 185 129 / 0.35), 0 0 20px -8px rgb(163 230 53 / 0.15);
+  --theme-gradient-text: linear-gradient(135deg, #ecfdf5 0%, #34d399 45%, #a3e635 100%);
+  --theme-gradient-button: linear-gradient(180deg, #34d399 0%, #10b981 55%, #059669 100%);
+  --theme-gradient-mesh:
+    radial-gradient(ellipse 65% 50% at 8% -8%, rgb(16 185 129 / 0.16), transparent 55%),
+    radial-gradient(ellipse 50% 40% at 92% 100%, rgb(52 211 153 / 0.1), transparent 50%),
+    radial-gradient(ellipse 45% 35% at 70% 20%, rgb(163 230 53 / 0.06), transparent 45%);
+  --theme-gradient-panel: linear-gradient(168deg, #102a24 0%, #0c221c 55%, #071a16 100%);
+  color-scheme: dark;
+}
